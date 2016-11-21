@@ -1,0 +1,22 @@
+{
+  "author": "Miguel Ángel Cofrancesco <mikicof@mandamelon.com> (http://miguelangelcofrancesco.com)",
+  "name": "web-personal",
+  "description": "Web personal de Miguel Ángel Cofrancesco",
+  "version": "1.0.0",
+  "homepage": "http://miguelangelcofrancesco.com",
+  "repository": {
+    "url": ""
+  },
+  "main": "app",
+  "scripts": {
+    "test": "grunt test"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "grunt": "^1.0.1"
+  },
+  "optionalDependencies": {},
+  "engines": {
+    "node": "*"
+  }
+}
