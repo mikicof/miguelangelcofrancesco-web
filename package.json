@@ -5,17 +5,8 @@
   "version": "1.0.0",
   "homepage": "http://miguelangelcofrancesco.com",
   "repository": {
-    "url": ""
+    "url": "https://mikicof@bitbucket.org/mikicof/miguelangelcofrancesco.com.git"
   },
-  "main": "app",
-  "scripts": {
-    "test": "grunt test"
-  },
-  "dependencies": {},
-  "devDependencies": {
-    "grunt": "^1.0.1"
-  },
-  "optionalDependencies": {},
   "engines": {
     "node": "*"
   }
