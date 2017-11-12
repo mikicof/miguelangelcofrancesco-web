@@ -21,7 +21,7 @@
 	</section>
 	<section>
 		<iframe width="100%" height="120" src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&feed=%2Fmikicof%2Ffall-session-2017%2F" frameborder="0" ></iframe>
-	</section>section
+	</section>
 </div>
 </article>
 <div id="arrow_box">
