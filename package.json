@@ -1,13 +1,23 @@
 {
-  "author": "Miguel Ángel Cofrancesco <mikicof@mandamelon.com> (http://miguelangelcofrancesco.com)",
-  "name": "web-personal",
-  "description": "Web personal de Miguel Ángel Cofrancesco",
-  "version": "1.0.0",
-  "homepage": "http://miguelangelcofrancesco.com",
-  "repository": {
-    "url": "https://mikicof@bitbucket.org/mikicof/miguelangelcofrancesco.com.git"
-  },
-  "engines": {
-    "node": "*"
-  }
+	"author": "Miguel Ángel Cofrancesco <mikicof@mandamelon.com> (http://miguelangelcofrancesco.com)",
+	"name": "web-personal",
+	"description": "Web personal de Miguel Ángel Cofrancesco",
+	"version": "2.0.0",
+	"homepage": "http://miguelangelcofrancesco.com",
+	"repository": {
+		"url": "https://bitbucket.org/mikicof/miguelangelcofrancesco.com.git"
+	},
+	"scripts": {
+		"lint": "eslint"
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.20.0",
+		"@html-eslint/eslint-plugin": "^0.34.0",
+		"@html-eslint/parser": "^0.34.0",
+		"@stylistic/eslint-plugin": "^3.1.0",
+		"eslint": "^8.57.1",
+		"eslint-plugin-lit": "^1.15.0",
+		"eslint-plugin-wc": "^2.2.0",
+		"globals": "^15.15.0"
+	}
 }

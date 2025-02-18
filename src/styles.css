@@ -1,0 +1,36 @@
+@font-face {
+    font-family: "DM Sans";
+    src: url(../assets/fonts/DMSans-VariableFont_opsz\,wght.ttf) format("truetype");
+}
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
+body {
+	background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite;
+	min-height: 100vh;
+
+	font-family: "DM Sans", serif;
+	font-optical-sizing: auto;
+	letter-spacing: -0.4px;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	margin: 0;
+	padding: 20px;
+	padding-top: 60px;
+	box-sizing: border-box;
+}

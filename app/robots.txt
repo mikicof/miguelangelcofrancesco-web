@@ -1,7 +1,0 @@
-User-Agent: *
-Disallow: 
-Disallow: /audio/
-Disallow: /history.js/
-Disallow: /images/
-
-Sitemap: http://miguelangelcofrancesco.com/sitemap.xml
