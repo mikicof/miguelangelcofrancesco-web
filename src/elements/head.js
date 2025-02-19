@@ -35,7 +35,7 @@ export class HeadElement extends LitElement {
 
 	render() {
 		return html`
-			<img alt="logo" src="../assets/images/logo.svg#logo">
+			<img alt="logo" src="assets/images/logo.svg#logo">
 			<h1>Miguel Ángel Cofrancesco</h1>
 			<p>
 				Arquitecto de software principalmente.<br>

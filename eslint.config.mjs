@@ -8,6 +8,9 @@ import lit from 'eslint-plugin-lit'
 
 /** @type {import('eslint').Linter.Config[]} */
 export default [
+	{
+		ignores: ['node_modules/', 'build/'],
+	},
 	{ languageOptions: { globals: globals.browser } },
 	pluginJs.configs.recommended,
 	stylistic.configs.customize({

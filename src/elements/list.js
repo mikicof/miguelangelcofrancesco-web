@@ -24,7 +24,7 @@ export class ListElement extends LitElement {
 						title="Enviar Email"
 						description="Respondo rápidamente al correo electrónico"
 						link="mailto:mikicof@mandamelon.com"
-						icon="../assets/images/social-icons/mail.svg"
+						icon="assets/images/social-icons/mail.svg"
 					></link-element>
 				</li>
 				<li>
@@ -32,7 +32,7 @@ export class ListElement extends LitElement {
 						title="Ir a mi perfil en LinkedIn"
 						description="Tengo una trayectoria laboral con un montón de años de experiencia a mis espaldas"
 						link="https://www.linkedin.com/in/mikicof/"
-						icon="../assets/images/social-icons/linkedin.svg"
+						icon="assets/images/social-icons/linkedin.svg"
 					></link-element>
 				</li>
 				<li>
@@ -40,7 +40,7 @@ export class ListElement extends LitElement {
 						title="Ir a mi perfil en Github"
 						description="Participo en algunos proyectos de software de todo tipo"
 						link="https://github.com/mikicof"
-						icon="../assets/images/social-icons/github.svg"
+						icon="assets/images/social-icons/github.svg"
 					></link-element>
 				</li>
 				<li>
@@ -48,7 +48,7 @@ export class ListElement extends LitElement {
 						title="Ir a mi perfil en Facebook"
 						description="De vez en cuando subo chorradas a mis amigos"
 						link="https://www.facebook.com/mikicof/"
-						icon="../assets/images/social-icons/facebook.svg"
+						icon="assets/images/social-icons/facebook.svg"
 					></link-element>
 				</li>
 				<li>
@@ -56,7 +56,7 @@ export class ListElement extends LitElement {
 						title="Ir a mi perfil en Instagram"
 						description="Algunas de estas chorradas también son públicas"
 						link="https://www.instagram.com/mikicof/"
-						icon="../assets/images/social-icons/instagram.svg"
+						icon="assets/images/social-icons/instagram.svg"
 					></link-element>
 				</li>
 			</ul>
