@@ -1,6 +1,0 @@
-RewriteEngine On
-RewriteCond %{HTTP_HOST} !^miguelangelcofrancesco\.com$ [NC]
-RewriteRule ^(.*)$ http://miguelangelcofrancesco.com/$1 [R=301,L]
-RewriteRule ^yo index.php?state=contenidoyo&title=yo
-RewriteRule ^portfolio index.php?state=contenidoportfolio&title=portfolio
-RewriteRule ^musica index.php?state=contenidomusica&title=musica
