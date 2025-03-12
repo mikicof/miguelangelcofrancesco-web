@@ -16,9 +16,10 @@ export class LinkElement extends LitElement {
 			transition: box-shadow 0.3s;
 			color: #FFF;
 			text-decoration: none;
+			box-shadow: 3px 5px 12px rgba(0,0,0,0.1);
 		}
 		a:hover {
-			box-shadow: 3px 5px 12px rgba(0,0,0,0.1);
+			box-shadow: none;
 		}
 
 		img {
@@ -27,6 +28,7 @@ export class LinkElement extends LitElement {
 		}
 
 		.link-text {
+			flex: 1;
 			overflow: hidden;
 			font-weight: 200;
 			position: relative;
@@ -51,6 +53,12 @@ export class LinkElement extends LitElement {
 		a:hover .link-text__description {
 			opacity: 0;
 		}
+
+		@media (prefers-reduced-motion: reduce) {
+			.link-text__title, .link-text__description {
+				transition: none;
+			}
+		}
 	`
 
 	static properties = {
@@ -68,6 +76,7 @@ export class LinkElement extends LitElement {
 					<span class="link-text__title">${this.title}</span>
 					<span class="link-text__description">${this.description}</span>
 				</span>
+				<img src="assets/images/chevron-right.svg" alt="chevron-icon">
 			</a>
 		`
 	}

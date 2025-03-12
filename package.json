@@ -1,11 +1,11 @@
 {
 	"author": "Miguel Ángel Cofrancesco <mikicof@mandamelon.com> (http://miguelangelcofrancesco.com)",
-	"name": "web-personal",
+	"name": "miguelangelcofrancesco-web",
 	"description": "Web personal de Miguel Ángel Cofrancesco",
-	"version": "2.0.0",
+	"version": "2.1.0",
 	"homepage": "http://miguelangelcofrancesco.com",
 	"repository": {
-		"url": "https://bitbucket.org/mikicof/miguelangelcofrancesco.com.git"
+		"url": "https://github.com/mikicof/miguelangelcofrancesco-web"
 	},
 	"scripts": {
 		"lint": "eslint",
