@@ -4,6 +4,10 @@
 	"description": "Web personal de Miguel Ángel Cofrancesco",
 	"version": "2.1.0",
 	"homepage": "http://miguelangelcofrancesco.com",
+	"engines": {
+		"node": ">=26.15.0",
+		"npm": ">=11.21.3"
+	},
 	"repository": {
 		"url": "https://github.com/mikicof/miguelangelcofrancesco-web"
 	},
@@ -12,21 +16,21 @@
 		"build": "rimraf ./build && rollup -c"
 	},
 	"devDependencies": {
-		"@eslint/js": "^9.20.0",
-		"@html-eslint/eslint-plugin": "^0.34.0",
-		"@html-eslint/parser": "^0.34.0",
-		"@rollup/plugin-node-resolve": "^16.0.0",
-		"@rollup/plugin-terser": "^0.4.4",
-		"@stylistic/eslint-plugin": "^3.1.0",
-		"@web/rollup-plugin-html": "^2.3.0",
-		"eslint": "^8.57.1",
-		"eslint-plugin-lit": "^1.15.0",
-		"eslint-plugin-wc": "^2.2.0",
-		"globals": "^15.15.0",
-		"lit": "^3.2.1",
-		"rimraf": "^6.0.1",
-		"rollup": "^4.34.8",
-		"rollup-copy-transform-css": "^2.1.0",
+		"@eslint/js": "^10.0.1",
+		"@html-eslint/eslint-plugin": "^0.69.0",
+		"@html-eslint/parser": "^0.69.0",
+		"@rollup/plugin-node-resolve": "^16.0.3",
+		"@rollup/plugin-terser": "^1.1.0",
+		"@stylistic/eslint-plugin": "^6.1.0",
+		"@web/rollup-plugin-html": "^4.0.1",
+		"eslint": "^10.16.0",
+		"eslint-plugin-lit": "^2.4.0",
+		"eslint-plugin-wc": "^3.1.1",
+		"globals": "^17.15.0",
+		"lit": "^3.3.3",
+		"rimraf": "^6.1.4",
+		"rollup": "^4.70.2",
+		"rollup-copy-transform-css": "^2.2.0",
 		"rollup-plugin-copy": "^3.5.0"
 	}
 }

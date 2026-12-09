@@ -17,8 +17,12 @@ The production code is another story, support for importmaps is not common and i
 To build the production version just run
 
 ```bash
-  npm install
+  npm ci
   npm run build
 ```
-    
+
+The only requirement is Node.js. The `.tool-versions` file specifies the
+project's Node.js version; install it manually or use any version manager that
+supports the file.
+
 It will be built in the _build_ folder.

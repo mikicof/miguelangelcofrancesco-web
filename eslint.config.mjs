@@ -23,6 +23,7 @@ export default [
 		rules: {
 			...html.configs['flat/recommended'].rules,
 			'@html-eslint/indent': ['error', 'tab'],
+			'@html-eslint/use-baseline': 'off',
 		},
 	},
 	{
@@ -32,6 +33,7 @@ export default [
 		rules: {
 			...html.configs['flat/recommended'].rules,
 			'@html-eslint/indent': ['error', 'tab'],
+			'@html-eslint/use-baseline': 'off',
 		},
 	},
 	wc.configs['flat/best-practice'],
