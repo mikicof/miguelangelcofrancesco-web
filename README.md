@@ -17,8 +17,22 @@ The production code is another story, support for importmaps is not common and i
 To build the production version just run
 
 ```bash
-  npm install
+  npm ci
   npm run build
 ```
-    
+
+The only requirement is Node.js. The `.tool-versions` file specifies the
+project's Node.js version; install it manually or use any version manager that
+supports the file.
+
 It will be built in the _build_ folder.
+
+## Deploying with GitHub Pages
+
+The GitHub Actions workflow checks and builds changes on pull requests to
+`master`, and deploys to GitHub Pages when changes are pushed to `master`.
+GitHub Pages must be enabled in the repository settings with the source set to
+**GitHub Actions**, and `miguelangelcofrancesco.com` must be set as the custom
+domain.
+
+Point the domain's DNS records to GitHub Pages before switching the site over.
